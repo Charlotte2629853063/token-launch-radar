@@ -1,1 +1,2 @@
+# local build output stays out of the entry snapshot
 out/
